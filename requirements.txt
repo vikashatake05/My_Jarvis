@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+ollama
+requests
+numpy
+scipy
+sounddevice
+soundfile
+faster-whisper
+piper-tts

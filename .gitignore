@@ -1,0 +1,65 @@
+# Python environments and bytecode
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated audio and model weights
+*.wav
+*.mp3
+*.onnx
+*.bin
+*.gguf
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables, credentials, and secrets
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+credentials.json
+secrets.json
+*_credentials.*
+*_secrets.*
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files, logs, and test/build artifacts
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+*.swp
+*.swo
+~$*
+tmp/
+temp/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+coverage/
+build/
+dist/
+*.egg-info/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
